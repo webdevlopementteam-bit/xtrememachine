@@ -128,7 +128,7 @@ export default function PlasticShredderContent({ faqs }) {
             {/* LEFT: PRODUCT IMAGE */}
             <div className="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-200">
               <img
-                src="/assets/plastic-shredder-machine.jpg"
+                src="/assets/plastic-shredder-machine.webp"
                 alt="Plastic Shredder Machine"
                 className="w-full h-auto object-cover"
               />

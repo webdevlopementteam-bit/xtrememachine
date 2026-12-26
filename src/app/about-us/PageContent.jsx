@@ -56,7 +56,7 @@ function About() {
       {/* BANNER */}
       <section className="w-full">
         <img
-          src="/assets/about-banner.jpeg"
+          src="/assets/about-banner.webp"
           alt="About Xtreme Machines - Plastic and Rubber Processing Machinery Manufacturer"
           className="w-full h-auto object-cover"
         />

@@ -54,7 +54,7 @@ function Home() {
     <>
       {/* BANNER */}
       <section className="w-full">
-        <img src="/assets/homebanner.jpeg" alt="Masterbatch Compounding Line | Filler Machine Compounding Line" className="w-full h-auto object-cover" />
+        <img src="/assets/homebanner.webp" alt="Masterbatch Compounding Line | Filler Machine Compounding Line" className="w-full h-auto object-cover" />
       </section>
 
       {/* ABOUT SECTION */}
@@ -104,7 +104,7 @@ function Home() {
             {/* RIGHT SIDE */}
             <div className="max-w-180 ml-auto">
               <img
-                src="/assets/home-2ndImage.jpg"
+                src="/assets/home-2ndImage.webp"
                 alt="Masterbatch Compounding Line Machine"
                 className="w-full rounded-2xl"
               />
@@ -115,7 +115,7 @@ function Home() {
                 </h3>
 
                 <img
-                  src="/assets/home-technicalImg.png"
+                  src="/assets/home-technicalImg.webp"
                   alt="Compounding Line Technical Specifications"
                   className="w-full rounded-xl"
                 />

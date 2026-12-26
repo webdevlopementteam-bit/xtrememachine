@@ -14,10 +14,10 @@ const machines = [
   {
     title: "1. 10 HP EVA Filler Compounding Machine",
     images: [
-      "/assets/filler-compound/10-hp-eva-filler-compounding-machine-1.jpg",
-      "/assets/filler-compound/10-hp-eva-filler-compounding-machine-2.jpg",
-      "/assets/filler-compound/10-hp-eva-filler-compounding-machine-3.jpg",
-      "/assets/filler-compound/10-hp-eva-filler-compounding-machine-4.jpg",
+      "/assets/filler-compound/10-hp-eva-filler-compounding-machine-1.webp",
+      "/assets/filler-compound/10-hp-eva-filler-compounding-machine-2.webp",
+      "/assets/filler-compound/10-hp-eva-filler-compounding-machine-3.webp",
+      "/assets/filler-compound/10-hp-eva-filler-compounding-machine-4.webp",
     ],
     alt: "10 HP EVA Filler Compounding Machine",
     description:
@@ -35,10 +35,10 @@ const machines = [
   {
     title: "2. 250HP PVC Compounding Line",
     images: [
-      "/assets/filler-compound/250hp-pvc-compounding-line-1.jpg",
-      "/assets/filler-compound/250hp-pvc-compounding-line-2.jpg",
-      "/assets/filler-compound/250hp-pvc-compounding-line-3.jpg",
-      "/assets/filler-compound/250hp-pvc-compounding-line-4.jpg",
+      "/assets/filler-compound/250hp-pvc-compounding-line-1.webp",
+      "/assets/filler-compound/250hp-pvc-compounding-line-2.webp",
+      "/assets/filler-compound/250hp-pvc-compounding-line-3.webp",
+      "/assets/filler-compound/250hp-pvc-compounding-line-4.webp",
     ],
     alt: "250HP PVC Compounding Line",
     description:
@@ -56,10 +56,10 @@ const machines = [
   {
     title: "3. PVC Compounding Machine",
     images: [
-      "/assets/filler-compound/pvc-compounding-machine-1.jpg",
-      "/assets/filler-compound/pvc-compounding-machine-2.jpg",
-      "/assets/filler-compound/pvc-compounding-machine-3.jpg",
-      "/assets/filler-compound/pvc-compounding-machine-4.jpg",
+      "/assets/filler-compound/pvc-compounding-machine-1.webp",
+      "/assets/filler-compound/pvc-compounding-machine-2.webp",
+      "/assets/filler-compound/pvc-compounding-machine-3.webp",
+      "/assets/filler-compound/pvc-compounding-machine-4.webp",
     ],
     alt: "PVC Compounding Machine",
     description:
@@ -81,9 +81,9 @@ const machines = [
   {
     title: "4. 25kW PVC Compounding Machine",
     images: [
-      "/assets/filler-compound/25kw-pvc-compounding-machine-1.jpg",
-      "/assets/filler-compound/25kw-pvc-compounding-machine-2.jpg",
-      "/assets/filler-compound/25kw-pvc-compounding-machine-3.jpg",
+      "/assets/filler-compound/25kw-pvc-compounding-machine-1.webp",
+      "/assets/filler-compound/25kw-pvc-compounding-machine-2.webp",
+      "/assets/filler-compound/25kw-pvc-compounding-machine-3.webp",
     ],
     alt: "25kW PVC Compounding Machine",
     description:
@@ -100,10 +100,10 @@ const machines = [
   {
     title: "5. Semi-Automatic PVC Compounding Machine",
     images: [
-      "/assets/filler-compound/semi-automatic-pvc-compounding-machine-1.jpg",
-      "/assets/filler-compound/semi-automatic-pvc-compounding-machine-2.jpg",
-      "/assets/filler-compound/semi-automatic-pvc-compounding-machine-3.jpg",
-      "/assets/filler-compound/semi-automatic-pvc-compounding-machine-4.jpg",
+      "/assets/filler-compound/semi-automatic-pvc-compounding-machine-1.webp",
+      "/assets/filler-compound/semi-automatic-pvc-compounding-machine-2.webp",
+      "/assets/filler-compound/semi-automatic-pvc-compounding-machine-3.webp",
+      "/assets/filler-compound/semi-automatic-pvc-compounding-machine-4.webp",
     ],
     alt: "Semi-Automatic PVC Compounding Machine",
     description:

@@ -275,7 +275,7 @@ export default function RubberProcessingMachinesBlog() {
           application.
         </p>
         <ProductImage
-          src="/assets/filler-compound/25kw-pvc-compounding-machine-1.jpg"
+          src="/assets/filler-compound/25kw-pvc-compounding-machine-1.webp"
           alt="Filler Pelletizing and Compounding Line by Xtreme Machines"
         />
 
