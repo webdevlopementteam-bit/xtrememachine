@@ -17,6 +17,14 @@ export const metadata = {
 function Blog() {
   const blogs = [
     {
+      image: "/assets/disperdion-kneader_image.webp",
+      title: "Which Companies Manufacture Rubber Processing Machines in India?",
+      description:
+        "Xtreme Machines, based in Mundka, New Delhi, manufactures rubber dispersion kneaders, compounding machinery, filler pelletizing lines, die face cutters and single shaft shredders. Learn how to compare manufacturers...",
+      category: "Dispersion Kneader",
+      link: "/rubber-processing-machines-manufacturer-india/",
+    },
+    {
       image: "/assets/blogs/blog1.webp",
       title:
         "Who is the Best Filler Machine Manufacturer in India for Industrial Packaging Needs?",
